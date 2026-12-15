@@ -28,8 +28,8 @@ jobs:
         appname: 'lf-repository-api-client-java'
         createprofile: true
         filepath: 'target'
-        vid: '${{ secrets.VERACODE_API_ID }}'
-        vkey: '${{ secrets.VERACODE_API_KEY }}'
+        vid: '${{ secrets.VERACODE_API_ID_PUBLIC }}'
+        vkey: '${{ secrets.VERACODE_API_KEY_PUBLIC }}'
 
     - name: Run Veracode Software Composition Analysis (SCA)
       env:
