@@ -56,7 +56,7 @@ public class BaseTest {
     protected static final String SMALL_TEXT_FILE_PATH = "src/test/java/com/laserfiche/repository/api/integration/testFiles/test.txt";
     protected static final String SMALL_JPEG_FILE_PATH = "src/test/java/com/laserfiche/repository/api/integration/testFiles/test.jpg";
 
-    protected static int readonlyTestFolderId = -1;
+    protected static int readonlyTestFolderId = 1;
     protected static int deleteAuditReasonId = -1;
     protected static String deleteAuditReasonComment;
 
@@ -76,7 +76,6 @@ public class BaseTest {
                     AuthorizationType.class, getEnvironmentVariable(AUTHORIZATION_TYPE));
         }
         repositoryId = getEnvironmentVariable(REPOSITORY_ID);
-        readonlyTestFolderId = Integer.parseInt(getEnvironmentVariable("READONLY_TEST_FOLDER_ID"));
         if (authorizationType == AuthorizationType.CLOUD_ACCESS_KEY) {
             servicePrincipalKey = getEnvironmentVariable(SERVICE_PRINCIPAL_KEY);
             String accessKeyBase64 = getEnvironmentVariable(ACCESS_KEY);
